@@ -7,6 +7,7 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-11-30 16:43 UTC | intraday-reversion | BUY      | TMO    | O=687.51 entry=683.27 target=687.51 trail=$19.16
 2026-11-30 15:13 UTC | intraday-reversion | BUY      | DIS    | O=127.3 entry=126.79 target=127.3 trail=$2.92
 2026-11-30 14:31 UTC | live-signal      | LONG-B   | TSLA   | DO: LONG-B TSLA | conf=high exp=+3.15% hit=61% t=+7.2
 2026-11-30 14:31 UTC | live-signal      | LONG-B   | AVGO   | DO: LONG-B AVGO | conf=high exp=+3.15% hit=61% t=+7.2
