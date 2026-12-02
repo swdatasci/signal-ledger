@@ -7,6 +7,9 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-12-02 15:12 UTC | intraday-reversion | BUY      | AMZN   | O=264.99 entry=263.21 target=264.99 trail=$8.04
+2026-12-02 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-01 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.35% hit=59% t=+4.3
 2026-11-30 16:43 UTC | intraday-reversion | BUY      | TMO    | O=687.51 entry=683.27 target=687.51 trail=$19.16
 2026-11-30 15:13 UTC | intraday-reversion | BUY      | DIS    | O=127.3 entry=126.79 target=127.3 trail=$2.92
 2026-11-30 14:31 UTC | live-signal      | LONG-B   | TSLA   | DO: LONG-B TSLA | conf=high exp=+3.15% hit=61% t=+7.2
