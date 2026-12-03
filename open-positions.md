@@ -9,7 +9,7 @@ by name rather than by account number.
 TradeStation accounts are NOT covered -- the heading used to say
 "current paper-trade book", which claimed a completeness this
 producer has never had.
-Last updated: 2026-12-03 13:29 UTC
+Last updated: 2026-12-03 13:30 UTC
 
 | Account | Symbol | Qty | Avg entry | Last | Unrealized |
 |---|---|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Last updated: 2026-12-03 13:29 UTC
 | paper1-sim | GLW | 14.833031135 | 185.673446 | 115.62 | -1039.104945 |
 | paper1-sim | HYLN | 667.187084823 | 4.396563 | 2.5 | -1265.362339 |
 | paper1-sim | KD | 229.417416298 | 12.045816 | 16.45 | 1010.396514 |
-| paper1-sim | KLAC | 12.307306946 | 258.7795 | 146.38 | -1383.335147 |
+| paper1-sim | KLAC | 12.307306946 | 258.7795 | 146.37 | -1383.45822 |
 | paper1-sim | SFM | 34.278082477 | 79.80814 | 49.75 | -1030.335402 |
 | paper1-sim | SHEN | 208.138099231 | 13.369441 | 9.9 | -722.122856 |
 | paper1-sim | TTMI | 19.100773369 | 151.82736 | 69.94 | -1564.111906 |
@@ -34,7 +34,7 @@ Last updated: 2026-12-03 13:29 UTC
 | paper2-sim | MSI | 1.212461442 | 412.376 | 553.71 | 171.362025 |
 | paper2-sim | NTRA | 1.497064516 | 314.088 | 319.29 | 7.787729 |
 | paper2-sim | OFLX | 15.561469032 | 32.13 | 21.98 | -157.948911 |
-| paper2-sim | PANW | 1.489091246 | 312.318 | 438.75 | 188.268784 |
+| paper2-sim | PANW | 1.489091246 | 312.318 | 437.33 | 186.154275 |
 | paper2-sim | PK | 34.601384083 | 14.45 | 16.63 | 75.431017 |
 | paper2-sim | RIG | 58.317929759 | 5.430577 | 4.9897 | -25.711034 |
 | paper2-sim | TEAM | 3.090525204 | 151.56 | 141 | -32.635946 |
