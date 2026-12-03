@@ -9,7 +9,7 @@ by name rather than by account number.
 TradeStation accounts are NOT covered -- the heading used to say
 "current paper-trade book", which claimed a completeness this
 producer has never had.
-Last updated: 2026-12-03 13:59 UTC
+Last updated: 2026-12-03 14:00 UTC
 
 | Account | Symbol | Qty | Avg entry | Last | Unrealized |
 |---|---|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ Last updated: 2026-12-03 13:59 UTC
 | paper2-sim | CRH | 4.451874276 | 112.31 | 94.32 | -80.089218 |
 | paper2-sim | FIRY | 117.417498447 | 8.52 | 17.14 | 1012.138836 |
 | paper2-sim | FSTR | 11.549780549 | 43.29 | 39.61 | -42.503192 |
-| paper2-sim | GOOG | 1.445400354 | 345.918 | 286.01 | -86.591045 |
+| paper2-sim | GOOG | 1.445400354 | 345.918 | 286.08 | -86.489867 |
 | paper2-sim | MSI | 1.212461442 | 412.376 | 554.33 | 172.113751 |
 | paper2-sim | NTRA | 1.497064516 | 314.088 | 320 | 8.850645 |
 | paper2-sim | OFLX | 15.561469032 | 32.13 | 21.98 | -157.948911 |
