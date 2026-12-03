@@ -9,11 +9,11 @@ by name rather than by account number.
 TradeStation accounts are NOT covered -- the heading used to say
 "current paper-trade book", which claimed a completeness this
 producer has never had.
-Last updated: 2026-12-03 14:29 UTC
+Last updated: 2026-12-03 14:30 UTC
 
 | Account | Symbol | Qty | Avg entry | Last | Unrealized |
 |---|---|---:|---:|---:|---:|
-| paper1-sim | CLS | 7.711593474 | 360.938373 | 232.1 | -993.549157 |
+| paper1-sim | CLS | 7.711593474 | 360.938373 | 233 | -986.608723 |
 | paper1-sim | FIRY | 299.42145515 | 9.142464 | 17.14 | 2394.633866 |
 | paper1-sim | GLW | 14.833031135 | 185.673446 | 117.441 | -1012.093995 |
 | paper1-sim | HYLN | 667.187084823 | 4.396563 | 2.505 | -1262.026404 |
@@ -26,18 +26,18 @@ Last updated: 2026-12-03 14:29 UTC
 | paper2-sim | ACAD | 23.47370892 | 21.3 | 17.64 | -85.913775 |
 | paper2-sim | AKAM | 5.484193207 | 85.09 | 97.62 | 68.716941 |
 | paper2-sim | AOSL | 18.488510301 | 25.24 | 27.81 | 47.515471 |
-| paper2-sim | CIEN | 1.765990248 | 263.348 | 294.165 | 54.422521 |
+| paper2-sim | CIEN | 1.765990248 | 263.348 | 295.27 | 56.373941 |
 | paper2-sim | CRH | 4.451874276 | 112.31 | 94.32 | -80.089218 |
 | paper2-sim | FIRY | 117.417498447 | 8.52 | 17.14 | 1012.138836 |
 | paper2-sim | FSTR | 11.549780549 | 43.29 | 39.61 | -42.503192 |
-| paper2-sim | GOOG | 1.445400354 | 345.918 | 286.99 | -85.174552 |
+| paper2-sim | GOOG | 1.445400354 | 345.918 | 286.82 | -85.42027 |
 | paper2-sim | MSI | 1.212461442 | 412.376 | 554.25 | 172.016754 |
 | paper2-sim | NTRA | 1.497064516 | 314.088 | 318.409 | 6.468815 |
 | paper2-sim | OFLX | 15.561469032 | 32.13 | 21.98 | -157.948911 |
-| paper2-sim | PANW | 1.489091246 | 312.318 | 446.52 | 199.839023 |
+| paper2-sim | PANW | 1.489091246 | 312.318 | 446.34 | 199.570987 |
 | paper2-sim | PK | 34.601384083 | 14.45 | 16.63 | 75.431017 |
 | paper2-sim | RIG | 58.317929759 | 5.430577 | 5 | -25.110359 |
-| paper2-sim | TEAM | 3.090525204 | 151.56 | 140.8 | -33.254051 |
+| paper2-sim | TEAM | 3.090525204 | 151.56 | 141.03 | -32.54323 |
 | paper2-sim | WAB | 1.833856604 | 272.644 | 296.01 | 42.849893 |
 | paper2-sim | WLKP | 21.367094017 | 23.4 | 21 | -51.281026 |
 
