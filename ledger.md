@@ -7,6 +7,9 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-12-09 15:34 UTC | intraday-reversion | BUY      | UNP    | O=293.8 entry=292.55 target=293.8 trail=$8.8
+2026-12-08 14:31 UTC | live-signal      | LONG-B   | CMCSA  | DO: LONG-B CMCSA | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-08 14:31 UTC | live-signal      | LONG-B   | T      | DO: LONG-B T | conf=high exp=+2.77% hit=60% t=+6.2
 2026-12-07 16:39 UTC | intraday-reversion | BUY      | AAPL   | O=348.84 entry=346.16 target=348.84 trail=$13.28
 2026-12-07 14:31 UTC | live-signal      | LONG-B   | ORCL   | DO: LONG-B ORCL | conf=high exp=+2.77% hit=60% t=+6.2
 2026-12-07 14:31 UTC | live-signal      | LONG-B   | AVGO   | DO: LONG-B AVGO | conf=high exp=+2.77% hit=60% t=+6.2
