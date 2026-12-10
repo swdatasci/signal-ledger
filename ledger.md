@@ -7,6 +7,7 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-12-10 16:11 UTC | intraday-reversion | BUY      | AMZN   | O=254.77 entry=252.75 target=254.77 trail=$15.04
 2026-12-10 16:08 UTC | intraday-reversion | BUY      | AAPL   | O=348.2 entry=345.82 target=348.2 trail=$14.32
 2026-12-10 15:17 UTC | intraday-reversion | BUY      | CSCO   | O=119.79 entry=118.73 target=119.79 trail=$5.8
 2026-12-10 15:03 UTC | intraday-reversion | BUY      | WMT    | O=124.91 entry=123.97 target=124.91 trail=$3.12
