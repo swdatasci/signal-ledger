@@ -7,6 +7,47 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-12-22 15:26 UTC | intraday-reversion | BUY      | ABBV   | O=291.0 entry=288.57 target=291.0 trail=$12.4
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | INTC   | DO: LONG-B INTC | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | NVDA   | DO: LONG-B NVDA | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | AMD    | DO: LONG-B AMD | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | TECL   | DO: LONG-B TECL | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | TQQQ   | DO: LONG-B TQQQ | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | AVGO   | DO: LONG-B AVGO | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-22 14:31 UTC | live-signal      | LONG-B   | TXN    | DO: LONG-B TXN | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-21 14:31 UTC | live-signal      | LONG-B   | ORCL   | DO: LONG-B ORCL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-21 14:31 UTC | live-signal      | LONG-B   | GOOGL  | DO: LONG-B GOOGL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-21 14:01 UTC | live-signal      | LONG-B   | POST-OPEXxBULL | DO: BUY SPY at open, SELL at close. Expected ~+0.46%. Strong signal, act on it. | conf=high exp=+0.46% hit=63% t=+8.7
+2026-12-21 14:01 UTC | live-signal      | LONG-B   | MONDAYxBULL | DO: BUY SPY at open (favor a gap-down open — the ideal setup), SELL at close. Expected ~+0.22%. | conf=high exp=+0.22% hit=56% t=+8.7
+2026-12-18 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | NVDA   | DO: LONG-B NVDA | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | AMD    | DO: LONG-B AMD | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | ORCL   | DO: LONG-B ORCL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | TQQQ   | DO: LONG-B TQQQ | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | QCOM   | DO: LONG-B QCOM | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-17 14:31 UTC | live-signal      | LONG-B   | TECL   | DO: LONG-B TECL | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | TQQQ   | DO: LONG-B TQQQ | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | ORCL   | DO: LONG-B ORCL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | QCOM   | DO: LONG-B QCOM | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | CAT    | DO: LONG-B CAT | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | TECL   | DO: LONG-B TECL | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | AVGO   | DO: LONG-B AVGO | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | AMD    | DO: LONG-B AMD | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | INTC   | DO: LONG-B INTC | conf=high exp=+3.35% hit=59% t=+4.3
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | TXN    | DO: LONG-B TXN | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-16 14:31 UTC | live-signal      | LONG-B   | UNH    | DO: LONG-B UNH | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-15 14:31 UTC | live-signal      | LONG-B   | ORCL   | DO: LONG-B ORCL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-15 14:31 UTC | live-signal      | LONG-B   | TSLA   | DO: LONG-B TSLA | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-14 14:31 UTC | live-signal      | LONG-B   | BA     | DO: LONG-B BA | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-14 14:00 UTC | live-signal      | LONG-B   | MONDAYxBULL | DO: BUY SPY at open (favor a gap-down open — the ideal setup), SELL at close. Expected ~+0.22%. | conf=high exp=+0.22% hit=56% t=+8.7
+2026-12-11 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+3.15% hit=61% t=+7.2
+2026-12-11 14:31 UTC | live-signal      | LONG-B   | CVX    | DO: LONG-B CVX | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-11 14:31 UTC | live-signal      | LONG-B   | ERX    | DO: LONG-B ERX | conf=high exp=+3.55% hit=59% t=+4.3
+2026-12-11 14:31 UTC | live-signal      | LONG-B   | XOM    | DO: LONG-B XOM | conf=high exp=+2.77% hit=60% t=+6.2
+2026-12-11 14:00 UTC | live-signal      | LONG-B   | FRIDAYxBULL | DO: BUY SPY at open, SELL at close. Expected ~+0.31%. | conf=high exp=+0.31% hit=59% t=+9.6
 2026-12-10 16:11 UTC | intraday-reversion | BUY      | AMZN   | O=254.77 entry=252.75 target=254.77 trail=$15.04
 2026-12-10 16:08 UTC | intraday-reversion | BUY      | AAPL   | O=348.2 entry=345.82 target=348.2 trail=$14.32
 2026-12-10 15:17 UTC | intraday-reversion | BUY      | CSCO   | O=119.79 entry=118.73 target=119.79 trail=$5.8
