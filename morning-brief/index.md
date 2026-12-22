@@ -10,6 +10,7 @@ Unlisted daily aggregation of cross-strategy signals. Not linked from any public
 
 ## Archive (newest first)
 
+- [2026-12-22](./2026-12-22.md)
 - [2026-12-21](./2026-12-21.md)
 - [2026-12-20](./2026-12-20.md)
 - [2026-12-19](./2026-12-19.md)
@@ -69,4 +70,3 @@ Unlisted daily aggregation of cross-strategy signals. Not linked from any public
 - [2026-10-19](./2026-10-19.md)
 - [2026-10-18](./2026-10-18.md)
 - [2026-10-17](./2026-10-17.md)
-- [2026-10-16](./2026-10-16.md)
