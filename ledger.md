@@ -7,6 +7,7 @@ Format: `YYYY-MM-DD HH:MM UTC | [strategy] | [action] | ticker | notes`
 
 ## Events
 
+2026-12-24 17:57 UTC | intraday-reversion | BUY      | AMD    | O=484.55 entry=479.0 target=484.55 trail=$30.48
 2026-12-23 15:04 UTC | intraday-reversion | BUY      | TMO    | O=720.0 entry=717.08 target=720.0 trail=$15.04
 2026-12-23 14:31 UTC | live-signal      | LONG-B   | SOXL   | DO: LONG-B SOXL | conf=high exp=+2.77% hit=60% t=+6.2
 2026-12-22 15:26 UTC | intraday-reversion | BUY      | ABBV   | O=291.0 entry=288.57 target=291.0 trail=$12.4
