@@ -9,7 +9,7 @@ by name rather than by account number.
 TradeStation accounts are NOT covered -- the heading used to say
 "current paper-trade book", which claimed a completeness this
 producer has never had.
-Last updated: 2026-12-24 20:30 UTC
+Last updated: 2026-12-24 21:00 UTC
 
 | Account | Symbol | Qty | Avg entry | Last | Unrealized |
 |---|---|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Last updated: 2026-12-24 20:30 UTC
 | paper1-sim | GLW | 14.833031135 | 185.673446 | 107.11 | -1165.33404 |
 | paper1-sim | HYLN | 667.187084823 | 4.396563 | 2.06 | -1558.924656 |
 | paper1-sim | KD | 229.417416298 | 12.045816 | 17.11 | 1161.812009 |
-| paper1-sim | KLAC | 12.307306946 | 258.7795 | 137.88 | -1487.947256 |
+| paper1-sim | KLAC | 12.307306946 | 258.7795 | 138.66 | -1478.347557 |
 | paper1-sim | SFM | 34.278082477 | 79.80814 | 49.56 | -1036.848237 |
 | paper1-sim | SHEN | 208.138099231 | 13.369441 | 10.68 | -559.775138 |
 | paper1-sim | TTMI | 19.100773369 | 151.82736 | 68.3052 | -1595.33785 |
@@ -30,11 +30,11 @@ Last updated: 2026-12-24 20:30 UTC
 | paper2-sim | CRH | 4.451874276 | 112.31 | 88.5 | -105.999127 |
 | paper2-sim | FIRY | 117.417498447 | 8.52 | 15.68 | 840.709289 |
 | paper2-sim | FSTR | 11.549780549 | 43.29 | 37.85 | -62.830806 |
-| paper2-sim | GOOG | 1.445400354 | 345.918 | 287.85 | -83.931508 |
+| paper2-sim | GOOG | 1.445400354 | 345.918 | 287.99 | -83.729152 |
 | paper2-sim | MSI | 1.212461442 | 412.376 | 568.7 | 189.536822 |
-| paper2-sim | NTRA | 1.497064516 | 314.088 | 312.72 | -2.047985 |
+| paper2-sim | NTRA | 1.497064516 | 314.088 | 310.25 | -5.745734 |
 | paper2-sim | OFLX | 15.561469032 | 32.13 | 20.75 | -177.089518 |
-| paper2-sim | PANW | 1.489091246 | 312.318 | 501.5 | 281.70926 |
+| paper2-sim | PANW | 1.489091246 | 312.318 | 501.9 | 282.304896 |
 | paper2-sim | PK | 34.601384083 | 14.45 | 16.11 | 57.438298 |
 | paper2-sim | RIG | 58.317929759 | 5.430577 | 4.78 | -37.940304 |
 | paper2-sim | TEAM | 3.090525204 | 151.56 | 128.65 | -70.803933 |
