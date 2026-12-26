@@ -11,6 +11,7 @@ Each entry: 3 LLMs (Claude, GPT, Gemini) × 2 prompt styles (naive, sophisticate
 
 ## Recent days
 
+- [2026-12-25](./2026-12-25)
 - [2026-12-24](./2026-12-24)
 - [2026-12-23](./2026-12-23)
 - [2026-12-22](./2026-12-22)
@@ -40,7 +41,6 @@ Each entry: 3 LLMs (Claude, GPT, Gemini) × 2 prompt styles (naive, sophisticate
 - [2026-11-28](./2026-11-28)
 - [2026-11-27](./2026-11-27)
 - [2026-11-26](./2026-11-26)
-- [2026-11-25](./2026-11-25)
 
 ## Source of truth
 
